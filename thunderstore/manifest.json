@@ -1,0 +1,10 @@
+{
+  "name": "ResourceCampUpgrades",
+  "version_number": "0.1.0",
+  "website_url": "",
+  "description": "Upgrade unlocked Human and Undead resource camps for larger morning shipments. Buy three tiers per camp with coins.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "BepInEx-HideManagerGameObject_Config-5.4.2304"
+  ]
+}
