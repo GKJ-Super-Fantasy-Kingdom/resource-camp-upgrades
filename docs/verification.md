@@ -32,8 +32,14 @@ The camp's existing variable overlay handles the mouse and controller. The upgra
 
 ## Checkpoint behavior
 
-`GameDataManager.SaveBuildings` calls `BuildingCity.GetQueue()` on each building before hashing the native game record. Camps have no native queue, so the mod supplies a tagged tier only when a tier has been purchased. `GameDataManager.LoadBuildings` calls `SetQueue(List<int>)` on each reconstructed site before the site's Unity Start. Missing and invalid tags resolve to level 0.
+`GameDataManager.SaveBuildings` calls `BuildingCity.GetQueue()` on each building when preparing the native game record. Camps have no native queue, so the mod supplies a tagged count of paid tiers after the first purchase. `GameDataManager.LoadBuildings` calls `SetQueue(List<int>)` on each reconstructed site before the site's Unity Start. Missing and invalid tags give the base level of 1. The display is one greater than the paid-tier count used by both 0.1.0 and 0.1.1.
 
 The kingdom and tavern both write with `void SaveManager.Save(string, string, bool)`. The Boolean selects the native backup behavior. The tavern retains each building record when it advances the day and recalculates the checksum. Returning to an older checkpoint restores both its coin balance and tiers.
 
-The local checks cover checkpoint record round-trips and native bindings offline. Fresh title-screen Continue, physical controller input, and in-game layout still need live verification in the shared playtest slot.
+## Live playtest
+
+On November 28, 2026, the exact 0.1.0 ZIP passed the Human Wheat Camp and Undead Bone Camp scenarios in separate private players. The probe staged the guard outcomes through the native camp callback and advanced the fresh processes through the title Continue and tavern callbacks. Purchases used a virtual mouse on Human and a virtual gamepad on both kingdoms. The gamepad opened the camps from the world map, moved focus between Buy and Cancel, submitted purchases and closed the panels. Captures cover 1× and 1.5× at 1920 × 1080.
+
+Both native saves recorded three paid tiers and the expected remaining wallet. A fresh Continue restored the same run and wallet in each kingdom. The upgraded camp dispatched one wagon with four units, and the unupgraded Quarry dispatched one unit. The copied test seeds already produced a native checksum mismatch on entry, and the Undead seed referenced an item absent from this lineup. The camp checks completed after those messages.
+
+Version 0.1.1 displays levels 1 through 4 and gives the current and prospective shipments separate lines. The Release build, installed-binding checks, local fixtures and ZIP verification passed for 0.1.1. The live captures cover 0.1.0.

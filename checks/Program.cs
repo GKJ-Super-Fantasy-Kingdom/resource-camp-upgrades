@@ -15,7 +15,8 @@ Check(!camp.TryBuy(0, 56, false, out var balance) && balance == 56 && camp.Level
     "The guard gate rejects a purchase with exact total funds.");
 Check(!camp.TryBuy(0, 7, true, out balance) && balance == 7 && camp.Level == 0,
     "Insufficient funds leave the tier and coin balance intact.");
-Check(camp.Save() == null && camp.Shipment(1, 5) == 1, "An old site has the native payout and no tag.");
+Check(camp.CampLevel == 1 && camp.Save() == null && camp.Shipment(1, 5) == 1,
+    "An old site shows level 1 and has the native payout and no tag.");
 
 int coins = 56;
 int[] costs = { 8, 16, 32 };
@@ -35,14 +36,16 @@ for (int quoted = 0; quoted < costs.Length; quoted++)
     BuildingRecord continued = JsonSerializer.Deserialize<BuildingRecord>(checkpoint);
     var rebuilt = new UpgradeState();
     rebuilt.Restore(continued.queue);
-    Check(rebuilt.Level == camp.Level && continued.coins == coins, "Continue reconstructs the paid tier and coins.");
+    Check(rebuilt.Level == camp.Level && rebuilt.CampLevel == quoted + 2 && continued.coins == coins,
+        "Continue reconstructs the paid tier, displayed level and coins.");
     Check(rebuilt.Shipment(0, 5) == 0, "An empty camp cannot create a shipment.");
     Check(rebuilt.Shipment(1, 5) == quoted + 2, "The first native shipment receives the bonus.");
     rebuilt.Restore(continued.queue);
     Check(rebuilt.Shipment(1, 5) == 1, "Restoring twice or replaying dispatch on one live site cannot repeat the bonus.");
 }
 
-Check(coins == 0 && !camp.TryBuy(3, 100, true, out balance) && balance == 100,
+Check(camp.CampLevel == 4 && camp.CampLevel == UpgradeState.MaxCampLevel &&
+    coins == 0 && !camp.TryBuy(3, 100, true, out balance) && balance == 100,
     "Max level consumes no more coins.");
 Check(other.Level == 0 && other.Shipment(1, 5) == 1, "A different site is independent.");
 var capped = new UpgradeState();

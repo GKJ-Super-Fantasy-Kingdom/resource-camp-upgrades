@@ -6,11 +6,13 @@ namespace ResourceCampUpgrades
     internal sealed class UpgradeState
     {
         internal const int Maximum = 3;
+        internal const int MaxCampLevel = Maximum + 1;
         private const int QueueMarker = 0x52435501;
         private static readonly int[] Prices = { 8, 16, 32 };
         private bool shipped;
 
         internal int Level { get; private set; }
+        internal int CampLevel => Level + 1;
 
         internal static int Price(int level) => level >= 0 && level < Maximum ? Prices[level] : 0;
         internal static int Payout(int level) => 1 + Math.Max(0, Math.Min(level, Maximum));

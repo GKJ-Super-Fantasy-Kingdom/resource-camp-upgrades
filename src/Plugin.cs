@@ -7,7 +7,7 @@ using SuperFantasyKingdom.Buildings;
 
 namespace ResourceCampUpgrades
 {
-    [BepInPlugin(Id, "Resource Camp Upgrades", "0.1.0")]
+    [BepInPlugin(Id, "Resource Camp Upgrades", "0.1.1")]
     public sealed class Plugin : BaseUnityPlugin
     {
         private const string Id = "gkj.sfk.resourcecampupgrades";

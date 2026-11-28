@@ -46,17 +46,18 @@ namespace ResourceCampUpgrades
 
         private static void Render(UIOverlayMessage panel, BuildingResourceWorld site)
         {
-            int level = Camps.State(site).Level;
+            var state = Camps.State(site);
+            int level = state.Level;
             var resource = RaceManager.Instance.GetResourceData(site.GetResource());
             string icon = $"<sprite name={resource.icon.name}>";
-            string payout = $"{UpgradeState.Payout(level)} {icon}";
-            string status = $"Camp level {level}/{UpgradeState.Maximum}";
+            string payout = $"Morning shipment  {UpgradeState.Payout(level)} {icon}";
+            string status = $"Camp level {state.CampLevel}/{UpgradeState.MaxCampLevel}";
             var cancel = panel.transform.Find("Buttons/Cancel").GetComponent<Button>();
 
             panel.SetCancel("", () => OverlayManager.Instance.Cancel());
             if (level == UpgradeState.Maximum)
             {
-                panel.SetMessage($"{status} · Max level\nMorning shipment  {payout}");
+                panel.SetMessage($"<color=#FFF0D4>{status} (Max level)\n{payout}</color>");
                 panel.RemoveAccept();
                 GamepadManager.Instance.SetGameObjectToSelect(cancel.gameObject, force: true);
                 return;
@@ -66,7 +67,7 @@ namespace ResourceCampUpgrades
             bool affordable = ResourceManager.Instance.GetCoins() >= price.amount;
             string nextPayout = $"{UpgradeState.Payout(level + 1)} {icon}";
             string reason = affordable ? "" : "\nNot enough coins";
-            panel.SetMessage($"{status}\nUpgrade morning shipment  {payout} → {nextPayout}{reason}");
+            panel.SetMessage($"<color=#FFF0D4>{status}\n{payout}\nAfter upgrade  {nextPayout}{reason}</color>");
             var buy = panel.SetAccept(price, () =>
             {
                 if (panel == null || !panel.gameObject.activeInHierarchy)
