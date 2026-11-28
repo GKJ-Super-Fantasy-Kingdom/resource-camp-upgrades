@@ -1,4 +1,5 @@
-"""Package the existing Release build as a local Thunderstore import."""
+"""Package the existing Release build for Thunderstore."""
+import argparse
 import json
 import struct
 from pathlib import Path
@@ -7,6 +8,9 @@ from xml.etree import ElementTree
 from zipfile import ZIP_DEFLATED, ZipFile
 
 root = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--output-dir", type=Path, default=root / "dist")
+args = parser.parse_args()
 listing = root / "thunderstore"
 project = ElementTree.parse(root / "ResourceCampUpgrades.csproj")
 manifest = json.loads((listing / "manifest.json").read_text(encoding="utf-8"))
@@ -18,6 +22,7 @@ framework = project.findtext(".//TargetFramework")
 members = {
     "manifest.json": listing / "manifest.json",
     "README.md": root / "README.md",
+    "CHANGELOG.md": root / "CHANGELOG.md",
     "icon.png": listing / "icon.png",
     f"plugins/{name}.dll": root / "bin" / "Release" / framework / f"{name}.dll",
 }
@@ -25,8 +30,8 @@ icon = members["icon.png"].read_bytes()
 if icon[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", icon[16:24]) != (256, 256):
     raise SystemExit("Expected a 256 by 256 PNG icon.")
 
-destination = root / "dist" / f"{name}-{version}.zip"
-destination.parent.mkdir(exist_ok=True)
+destination = args.output_dir.resolve() / f"{name}-{version}.zip"
+destination.parent.mkdir(parents=True, exist_ok=True)
 with TemporaryDirectory(dir=destination.parent) as scratch:
     staged = Path(scratch) / destination.name
     with ZipFile(staged, "w", compression=ZIP_DEFLATED) as archive:

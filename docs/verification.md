@@ -42,4 +42,11 @@ On November 28, 2026, the exact 0.1.0 ZIP passed the Human Wheat Camp and Undead
 
 Both native saves recorded three paid tiers and the expected remaining wallet. A fresh Continue restored the same run and wallet in each kingdom. The upgraded camp dispatched one wagon with four units, and the unupgraded Quarry dispatched one unit. The copied test seeds already produced a native checksum mismatch on entry, and the Undead seed referenced an item absent from this lineup. The camp checks completed after those messages.
 
-Version 0.1.1 displays levels 1 through 4 and gives the current and prospective shipments separate lines. The Release build, installed-binding checks, local fixtures and ZIP verification passed for 0.1.1. The live captures cover 0.1.0.
+## Version 0.1.1
+
+The Release build, native binding checks, state fixtures, and package verification passed. The live runs on Steam build 0.8.070 used DLL SHA-256 `19aa0c07e1481f4ccbb0feeeefa3f49c0b71a147b841c98bb5485cc684f919b3`.
+
+- Human Wheat Camp and Undead Bone Camp displayed levels 1 through 4 at 1× and 1.5× UI scale. A fresh Continue in each kingdom restored the paid tiers from a 0.1.0 checkpoint.
+- The six remaining camp sites shipped their own resources. Each site's upgrades stayed independent before and after a native Save and fresh Continue.
+- Human and Undead road wagons credited the receiving storage once per delivery. With ports built, the Gold and Blood Camp runs handed the same cargo from camp wagon to ship to final wagon and settled once at the destination.
+- On the copied Human Day 14 save, all 19 gameplay plugins from `Test - Mods` loaded. Virtual controller input opened the Wheat Camp panel and closed it with the tier and wallet intact.
