@@ -50,4 +50,6 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 2. If prompted, install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject_Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
 3. Choose **Modded**, load your kingdom, and open an unlocked resource camp.
 
-[Verification notes](https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/blob/v0.1.1/docs/verification.md) · [Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)
+[Verification notes](https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/blob/main/docs/verification.md) · [Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)
+
+The [MIT License](https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/blob/main/LICENSE) covers the mod code only. Game artwork, including the in-game sprites in the icon and the game imagery in the screenshots, remains with its respective rights holders.

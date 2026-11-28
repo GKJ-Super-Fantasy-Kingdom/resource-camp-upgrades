@@ -4,8 +4,8 @@ The project defaults to the installed Steam game and the offline BepInEx 5.4.230
 
 ```powershell
 dotnet build ResourceCampUpgrades.csproj -c Release
-dotnet run --project checks/CampChecks.csproj -c Release
-pwsh -NoProfile -File checks/Test-NativeBindings.ps1
+dotnet run --project tests/CampChecks.csproj -c Release
+pwsh -NoProfile -File tests/Test-NativeBindings.ps1
 python package.py
 ```
 
