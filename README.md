@@ -6,7 +6,7 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 
 - Upgrade each camp independently from level 1 to level 4. The three upgrades cost **8**, **16**, and **32** coins.
 - See the current shipment, the next shipment, and the price before buying. At level 4, the panel shows **Max level**.
-- Keep purchased tiers through native Save and Continue. Each camp still ships its own resource on the game's normal schedule and delivery route.
+- Keep your upgrades when you save and continue. Each camp still sends its usual resource each morning.
 
 | Camp level | Morning shipment | Next cost |
 | --- | ---: | ---: |
@@ -40,9 +40,9 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 
 ## Compatibility
 
-- Verified on Super Fantasy Kingdom Steam build **0.8.070** with BepInEx **5.4.2305**. The mod checks the game assembly on startup and disables its patches on unverified builds.
-- Tested all camp sites in both kingdoms, including wagon-to-ship deliveries from the Gold and Blood Camps. The Wheat Camp panel also passed a combined smoke test with 19 gameplay plugins loaded, including [Production Bottlenecks](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ProductionBottlenecks/), [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/), and [Daily Caravan](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/DailyCaravan/).
-- Saves without camp upgrade data start at level 1. Saves from 0.1.0 retain their purchased tiers. A kingdom checkpoint written after removing the mod can lose the stored tiers.
+- For Super Fantasy Kingdom **0.8.070** on Steam. Camp upgrades are available in both the Human and Undead kingdoms.
+- The Wheat Camp upgrade panel opened with [Production Bottlenecks](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ProductionBottlenecks/), [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/), and [Daily Caravan](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/DailyCaravan/) enabled together. Production Bottlenecks' **Blocked Buildings** button still appeared in the panel.
+- You can add the mod to an existing save. Camps without upgrades start at level 1, and upgrades bought in 0.1.0 carry over. If you save in your kingdom with the mod removed, those upgrades can be lost.
 
 ## Installation
 
