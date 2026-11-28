@@ -1,6 +1,12 @@
 # Resource Camp Upgrades
 
-Open a resource camp after defeating its guard to upgrade its morning shipment. Each camp starts at level 1. Buy the three upgrades in order for **8**, **16**, and **32** coins.
+Upgrade unlocked resource camps for larger morning shipments in the Human and Undead kingdoms.
+
+## Features
+
+- Upgrade each camp independently from level 1 to level 4. The three upgrades cost **8**, **16**, and **32** coins.
+- See the current shipment, the next shipment, and the price before buying. At level 4, the panel shows **Max level**.
+- Keep purchased tiers through native Save and Continue. Each camp still ships its own resource on the game's normal schedule and delivery route.
 
 | Camp level | Morning shipment | Next cost |
 | --- | ---: | ---: |
@@ -16,9 +22,11 @@ Open a resource camp after defeating its guard to upgrade its morning shipment. 
 | Stone Camp (Quarry) | Stone Camp (Quarry) | Hydra |
 | Gold Camp | Blood Camp | Dragon |
 
-Open the unlocked camp with the mouse or the controller's normal world cursor and confirm the coin price. The upgrade applies on the camp's next native wagon shipment. Each purchase affects that camp only. The game still decides when a shipment occurs, what resource it carries, and how the wagon reaches the kingdom.
+## How to Use
 
-Purchased tiers travel in the camp's native building record across nights and Continue. Saves without camp upgrade data start at level 1. Upgrading from 0.1.0 retains purchased tiers. A checkpoint written in the kingdom after removing the mod can lose the tiers because the unmodded camp does not write tier data.
+1. Defeat the monster guarding the camp to unlock it.
+2. Open the camp with the mouse or the controller's world cursor.
+3. Confirm the displayed coin price. The upgrade applies to that camp's next morning shipment.
 
 ## Screenshots
 
@@ -32,6 +40,14 @@ Purchased tiers travel in the camp's native building record across nights and Co
 
 ## Compatibility
 
-Tested on Super Fantasy Kingdom Steam build **0.8.070** with BepInEx **5.4.2305**. The mod checks the game assembly on startup and disables its patches on unverified builds.
+- Verified on Super Fantasy Kingdom Steam build **0.8.070** with BepInEx **5.4.2305**. The mod checks the game assembly on startup and disables its patches on unverified builds.
+- Tested all camp sites in both kingdoms, including wagon-to-ship deliveries from the Gold and Blood Camps. The Wheat Camp panel also passed a combined smoke test with 19 gameplay plugins loaded, including [Production Bottlenecks](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ProductionBottlenecks/), [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/), and [Daily Caravan](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/DailyCaravan/).
+- Saves without camp upgrade data start at level 1. Saves from 0.1.0 retain their purchased tiers. A kingdom checkpoint written after removing the mod can lose the stored tiers.
 
-Live checks covered the four camp sites in each kingdom, Save and Continue, mouse and controller input using virtual devices, and wagon delivery. Gold and Blood Camp were also checked on the route through a built port. The Wheat Camp panel opened with the full GKJ `Test - Mods` lineup enabled.
+## Installation
+
+1. Choose **Install with App** on the [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ResourceCampUpgrades/) and select your **Super Fantasy Kingdom** profile.
+2. If prompted, install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject_Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
+3. Choose **Modded**, load your kingdom, and open an unlocked resource camp.
+
+[Verification notes](https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/blob/v0.1.1/docs/verification.md) · [Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)

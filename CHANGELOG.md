@@ -5,7 +5,7 @@
 - Displays camp levels from 1 through 4. Level 4 is the maximum.
 - Shows the current and prospective morning shipments on separate lines.
 - Retains upgrades purchased in 0.1.0 when continuing a saved run.
-- First public release of camp upgrades for both kingdoms, with new package artwork.
+- First public release of camp upgrades for both kingdoms, with the Morning Shipment package icon.
 
 ## 0.1.0
 
