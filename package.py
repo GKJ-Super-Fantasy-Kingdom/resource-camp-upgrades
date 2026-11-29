@@ -21,7 +21,7 @@ if name != "ResourceCampUpgrades" or version != project.findtext(".//Version"):
 framework = project.findtext(".//TargetFramework")
 members = {
     "manifest.json": listing / "manifest.json",
-    "README.md": root / "README.md",
+    "README.md": root / "thunderstore/README.md",
     "CHANGELOG.md": root / "CHANGELOG.md",
     "LICENSE": root / "LICENSE",
     "icon.png": listing / "icon.png",

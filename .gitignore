@@ -5,3 +5,9 @@
 **/bin/
 **/obj/
 __pycache__/
+
+# Local development and generated files
+/.local/
+/.tmp/
+.vs/
+*.user

@@ -1,6 +1,6 @@
 # Build and verification
 
-The project defaults to the installed Steam game and the offline BepInEx 5.4.2305 portfolio profile. Supply `-p:GameDir=...` and `-p:ProfileDir=...` to build against equivalent locations. The profile directory contains `BepInEx/core`.
+Select GameDir and ProfileDir using the [contributor guide](../CONTRIBUTING.md#build-and-test). The offline verification used a BepInEx 5.4.2305 profile.
 
 ```powershell
 dotnet build ResourceCampUpgrades.csproj -c Release

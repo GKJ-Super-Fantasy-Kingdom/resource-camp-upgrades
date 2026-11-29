@@ -1,10 +1,12 @@
 #requires -Version 7.0
 param(
-    [string]$GameDir = 'D:/SteamLibrary/steamapps/common/Super Fantasy Kingdom',
-    [string]$ProfileDir = 'D:/SFK-QA/profiles/portfolio/0.8.070'
+    [string]$GameDir = $env:GameDir,
+    [string]$ProfileDir = $env:ProfileDir
 )
 
 $ErrorActionPreference = 'Stop'
+if (!$GameDir) { throw 'Set GameDir or pass -GameDir to select the Super Fantasy Kingdom installation.' }
+if (!$ProfileDir) { throw 'Set ProfileDir or pass -ProfileDir to select the BepInEx profile root.' }
 Add-Type -Path (Join-Path $ProfileDir 'BepInEx/core/Mono.Cecil.dll')
 $managed = Join-Path $GameDir 'Super Fantasy Kingdom_Data/Managed/Assembly-CSharp.dll'
 $assembly = [Mono.Cecil.AssemblyDefinition]::ReadAssembly($managed)

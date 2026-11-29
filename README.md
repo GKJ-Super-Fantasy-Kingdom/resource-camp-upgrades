@@ -2,6 +2,12 @@
 
 Upgrade unlocked resource camps for larger morning shipments in the Human and Undead kingdoms.
 
+## Installation
+
+1. Choose **Install with App** on the [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ResourceCampUpgrades/) and select your **Super Fantasy Kingdom** profile.
+2. If prompted, install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject_Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
+3. Choose **Modded**, load your kingdom, and open an unlocked resource camp.
+
 ## Features
 
 - Upgrade each camp independently from level 1 to level 4. The three upgrades cost **8**, **16**, and **32** coins.
@@ -28,28 +34,38 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 2. Open the camp with the mouse or the controller's world cursor.
 3. Confirm the displayed coin price. The upgrade applies to that camp's next morning shipment.
 
-## Screenshots
-
-**Human Wheat Camp**
-
-![Human Wheat Camp at level 1, with an eight-coin upgrade from one to two wheat](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/v0.1.1/docs/screenshots/wheat-camp-upgrade.png)
-
-**Undead Bone Camp**
-
-![Undead Bone Camp at level 4, showing the four-bone morning shipment](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/v0.1.1/docs/screenshots/bone-camp-max-level.png)
-
 ## Compatibility
 
 - For Super Fantasy Kingdom **0.8.070** on Steam. Camp upgrades are available in both the Human and Undead kingdoms.
 - The Wheat Camp upgrade panel opened with [Production Bottlenecks](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ProductionBottlenecks/), [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/), and [Daily Caravan](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/DailyCaravan/) enabled together. Production Bottlenecks' **Blocked Buildings** button still appeared in the panel.
 - You can add the mod to an existing save. Camps without upgrades start at level 1, and upgrades bought in 0.1.0 carry over. If you save in your kingdom with the mod removed, those upgrades can be lost.
 
-## Installation
+## Screenshots
 
-1. Choose **Install with App** on the [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ResourceCampUpgrades/) and select your **Super Fantasy Kingdom** profile.
-2. If prompted, install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject_Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
-3. Choose **Modded**, load your kingdom, and open an unlocked resource camp.
+**Human Wheat Camp**
 
-[Verification notes](https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/blob/main/docs/verification.md) · [Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)
+![Human Wheat Camp at level 1, with an eight-coin upgrade from one to two wheat](docs/screenshots/wheat-camp-upgrade.png)
 
-The [MIT License](https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/blob/main/LICENSE) covers the mod code only. Game artwork, including the in-game sprites in the icon and the game imagery in the screenshots, remains with its respective rights holders.
+**Undead Bone Camp**
+
+![Undead Bone Camp at level 4, showing the four-bone morning shipment](docs/screenshots/bone-camp-max-level.png)
+
+## Development
+
+Set the build inputs in the [contributor guide](CONTRIBUTING.md#build-and-test) before running the build or package commands.
+
+See the [verification notes](docs/verification.md) for tested behavior and release evidence.
+
+See the [Thunderstore player guide](thunderstore/README.md) for the packaged README source.
+
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) for build inputs, checks, and issue reports.
+
+## License and Credits
+
+The [MIT License](LICENSE) covers the mod code only. Game artwork, including the in-game sprites in the icon and the game imagery in the screenshots, remains with its respective rights holders.
+
+## Support
+
+[Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)
