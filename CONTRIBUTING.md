@@ -23,4 +23,14 @@ Keep the changes focused, record the checks you ran, and update both README guid
 
 ## Commit Messages
 
-Use Conventional Commits, for example `fix(ui): restore selection after closing the panel`.
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for new commit subjects and pull request titles. Use a lowercase type with an optional component scope, for example `fix(camps): restore upgrade costs` or `docs: clarify optional compatibility`.
+
+The GitHub **Check PR title** job runs for pull requests into `main` and reruns when the title changes. During the pilot, the job reports a pass or failure. Branch protection settings are unchanged.
+
+To enable the local commit message check, first inspect `git config --show-origin --get core.hooksPath` and the existing hooks for this checkout. If there is an existing hook setup, review how to integrate the check with it. Otherwise, run this from the repository root with Python 3 available.
+
+```powershell
+git config --local core.hooksPath .githooks
+```
+
+The hook accepts Git's standard merge subject during an actual merge and permits local autosquash commits with valid target subjects. Finish autosquash before landing the changes. Existing commit subjects and release tags stay intact.
