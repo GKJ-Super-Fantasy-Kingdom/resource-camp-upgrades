@@ -30,6 +30,10 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 
 ## Screenshots
 
+![Human Wheat Camp at 1.5× showing the next shipment](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/75527a4ea47913d2959608b8832f672a0c44fd26/docs/screenshots/wheat-camp-upgrade-1p5x.png)
+
+![Undead Boneyard after Continue at level 2, showing a two-Bone shipment](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/75527a4ea47913d2959608b8832f672a0c44fd26/docs/screenshots/boneyard-level-2-1p5x.png)
+
 **Human Wheat Camp**
 
 ![Human Wheat Camp at level 1, with an eight-coin upgrade from one to two wheat](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/v0.1.1/docs/screenshots/wheat-camp-upgrade.png)
@@ -40,7 +44,7 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 
 ## Compatibility
 
-- For Super Fantasy Kingdom **0.8.070** on Steam. Camp upgrades are available in both the Human and Undead kingdoms.
+- For Super Fantasy Kingdom **0.8.071** on Steam. Camp upgrades are available in both the Human and Undead kingdoms.
 - The Wheat Camp upgrade panel opened with [Production Bottlenecks](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ProductionBottlenecks/), [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/), and [Daily Caravan](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/DailyCaravan/) enabled together. Production Bottlenecks' **Blocked Buildings** button still appeared in the panel.
 - You can add the mod to an existing save. Camps without upgrades start at level 1, and upgrades bought in 0.1.0 carry over. If you save in your kingdom with the mod removed, those upgrades can be lost.
 

@@ -36,11 +36,15 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 
 ## Compatibility
 
+This release was checked in the combined Human and Undead lineup on Super Fantasy Kingdom **0.8.071** (Steam build 27039786).
+
 - For Super Fantasy Kingdom **0.8.070** on Steam. Camp upgrades are available in both the Human and Undead kingdoms.
 - The Wheat Camp upgrade panel opened with [Production Bottlenecks](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ProductionBottlenecks/), [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/), and [Daily Caravan](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/DailyCaravan/) enabled together. Production Bottlenecks' **Blocked Buildings** button still appeared in the panel.
 - You can add the mod to an existing save. Camps without upgrades start at level 1, and upgrades bought in 0.1.0 carry over. If you save in your kingdom with the mod removed, those upgrades can be lost.
 
 ## Screenshots
+
+![Undead Boneyard after Continue at level 2, showing a two-Bone shipment](docs/screenshots/boneyard-level-2-1p5x.png)
 
 **Human Wheat Camp**
 
@@ -49,6 +53,10 @@ Upgrade unlocked resource camps for larger morning shipments in the Human and Un
 **Undead Bone Camp**
 
 ![Undead Bone Camp at level 4, showing the four-bone morning shipment](docs/screenshots/bone-camp-max-level.png)
+
+![Human Wheat Camp at 1.5× with its eight-coin upgrade and next shipment preview.](docs/screenshots/wheat-camp-upgrade-1p5x.png)
+
+Human at 1.5× on game build 0.8.071. The preview shows the morning shipment increasing from one Wheat to two.
 
 ## Development
 

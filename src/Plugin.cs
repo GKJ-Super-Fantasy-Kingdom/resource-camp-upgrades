@@ -7,21 +7,23 @@ using SuperFantasyKingdom.Buildings;
 
 namespace ResourceCampUpgrades
 {
-    [BepInPlugin(Id, "Resource Camp Upgrades", "0.1.1")]
+    [BepInPlugin(Id, "Resource Camp Upgrades", "0.1.2")]
     public sealed class Plugin : BaseUnityPlugin
     {
         private const string Id = "gkj.sfk.resourcecampupgrades";
-        private static readonly Guid SupportedGame = new Guid("da6b1cd7-6dac-4d65-8647-db23f22f811b");
         private Harmony harmony;
 
         internal static Plugin Instance { get; private set; }
 
         private void Awake()
         {
-            if (typeof(BuildingResourceWorld).Module.ModuleVersionId != SupportedGame)
+            const string testedGameVersion = "0.8.071";
+            var runningGameVersion = UnityEngine.Application.version;
+            if (!System.Version.TryParse(runningGameVersion, out var gameVersion) ||
+                gameVersion > new System.Version(testedGameVersion))
             {
-                Logger.LogWarning("Resource Camp Upgrades requires the verified Super Fantasy Kingdom 0.8.070 build.");
-                return;
+                Logger.LogWarning($"Super Fantasy Kingdom {runningGameVersion} is untested for this mod. " +
+                    $"Last tested on {testedGameVersion}. If you encounter an issue while playing with this mod, report it at https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/issues");
             }
 
             try

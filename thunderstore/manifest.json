@@ -1,6 +1,6 @@
 {
   "name": "ResourceCampUpgrades",
-  "version_number": "0.1.1",
+  "version_number": "0.1.2",
   "website_url": "https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades",
   "description": "Upgrade unlocked Human and Undead resource camps for larger morning shipments. Buy three tiers per camp with coins.",
   "dependencies": [

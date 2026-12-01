@@ -35,7 +35,11 @@ function Require-CallsInOrder($Method, [string[]]$Calls) {
 }
 
 try {
-    if ($module.Mvid -ne [guid]'da6b1cd7-6dac-4d65-8647-db23f22f811b') { throw 'Unsupported game MVID.' }
+    $auditedBuilds = @(
+        [guid]'da6b1cd7-6dac-4d65-8647-db23f22f811b'
+        [guid]'6b060820-5c8c-4893-ac35-475e7ac6a355'
+    )
+    if ($module.Mvid -notin $auditedBuilds) { throw 'Unsupported game MVID.' }
     $save = Require-Method 'SaveManager' 'Save' 'System.Void' @('System.String', 'System.String', 'System.Boolean')
     Require-CallsInOrder $save @('System.IO.File::Move', 'SaveManager::WriteToFile')
     $load = Require-Method 'SaveManager' 'Load' 'System.String' @('System.String', 'System.Boolean', 'System.Boolean', 'System.Boolean')
