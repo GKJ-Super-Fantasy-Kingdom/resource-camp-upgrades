@@ -1,20 +1,23 @@
 # Current release
 
-Package `ResourceCampUpgrades`. Source manifest version `0.1.1`.
+- Status — Local package verified.
+- Package — ResourceCampUpgrades 0.1.2
+- Game — Super Fantasy Kingdom 0.8.071
+- ZIP filename — ResourceCampUpgrades-0.1.2.zip
+- ZIP SHA-256 — eef09d2c7b0a7303f3947c3f32cfecb707a8fbc41365053c6c2886b498323966
+- DLL SHA-256 — be046425a1872df644852efe9daaca1a8beb2165812832a74da19a87d3c225b6
+- Verified on — 2026-12-01
+- Evidence scope — Installed game checks, package verification and managed-code equivalence with the live-tested candidate.
 
 ## Build and package inputs
 
-- C# project and checks. [ResourceCampUpgrades.csproj](../../ResourceCampUpgrades.csproj) · [tests](../../tests)
-- Package manifest, icon, and recipe. [thunderstore/manifest.json](../../thunderstore/manifest.json) · [thunderstore/icon.png](../../thunderstore/icon.png) · [package.py](../../package.py)
-- Packaged README source. [README.md](../../README.md)
-- Approved screenshots. [docs/screenshots](../../docs/screenshots)
-- Working source license. [LICENSE](../../LICENSE)
-- Existing release and test receipts. [docs/verification.md](../../docs/verification.md)
+- [Build project](../../ResourceCampUpgrades.csproj), [package recipe](../../package.py), [manifest](../../thunderstore/manifest.json), [player guide](../../thunderstore/README.md), and [icon](../../thunderstore/icon.png).
+- Source revision 7ff73922469122adb4555f6cd995da8195809014. The package was built from an isolated clean revision against Steam build 27039786 and the BepInEx 5 loader.
 
-## Release record
+## Verification
 
-- Verified public version `0.1.1` in Super Fantasy Kingdom → Mods. [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ResourceCampUpgrades/)
-- Source tag `v0.1.1` at `a8df1c6eca2d06a1b5b89575103a80992d302eea`. [GitHub tag](https://github.com/GKJ-Super-Fantasy-Kingdom/resource-camp-upgrades/tree/v0.1.1)
-- Exact public ZIP SHA-256 `9a82b7f8b739513856875e11c777f71efd9549daa3ab27205cc96d2f637b5bed`.
-- Packaged DLL SHA-256 `19aa0c07e1481f4ccbb0feeeefa3f49c0b71a147b841c98bb5485cc684f919b3`.
-- The public 0.1.1 ZIP predates the MIT license commit. The current packager includes the tracked license.
+- Checked manifest, plugin name and version, archive member inventory, icon, README and license bytes.
+- Compared the release DLL with the candidate. Managed signatures, method bodies, exception handlers, dependency references, and embedded resources matched after allowing for version metadata.
+- The prior-version DLL passed virtual controller purchase at both scales, native Save, restored tier and a two-Bone wagon after fresh Continue.
+
+- In-game screenshots [wheat-camp-upgrade-1p5x](../../docs/screenshots/wheat-camp-upgrade-1p5x.png), [boneyard-level-2-1p5x](../../docs/screenshots/boneyard-level-2-1p5x.png).
